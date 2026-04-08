@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>I Love You Bangaram ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: white;
+            font-family: Arial;
+
+            /* Background Image */
+            background: url("https://images.unsplash.com/photo-1518199266791-5375a83190b7") no-repeat center center/cover;
+            height: 100vh;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 45px;
+        }
+
+        #text {
+            font-size: 30px;
+            border-right: 3px solid white;
+            display: inline-block;
+            padding-right: 5px;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 10px 20px;
+            font-size: 18px;
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkred;
+        }
+
+        #msg {
+            margin-top: 20px;
+            font-size: 24px;
+            color: #ffccd5;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+    <h1>For My Bangaram ❤️</h1>
+    <div id="text"></div>
+
+    <button onclick="showMessage()">Click Me 💖</button>
+    <p id="msg"></p>
+</div>
+
+<script>
+    const message = "I love you too much Bangaram ❤️";
+    let i = 0;
+
+    function typing() {
+        if (i < message.length) {
+            document.getElementById("text").innerHTML += message.charAt(i);
+            i++;
+            setTimeout(typing, 100);
+        }
+    }
+
+    function showMessage() {
+        document.getElementById("msg").innerHTML =
+        "You are my life, my everything ❤️";
+    }
+
+    window.onload = typing;
+</script>
+
+</body>
+</html>
